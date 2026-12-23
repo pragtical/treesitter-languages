@@ -2,7 +2,7 @@
     "addons": [
         {
             "id": "treesitter_bash",
-            "version": "177",
+            "version": "178",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -13,33 +13,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_bash-aarch64-darwin.zip",
-                    "checksum": "8488a3e9297c6a7776998ee04dc57ab977362ddcc066880518dbf05d85fd6aa4"
+                    "checksum": "222e8e7866085fb63f46c7a585a680c07d43e631b3faf12f5c91f08ef7b38643"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_bash-aarch64-linux.zip",
-                    "checksum": "cf7a334e90205418cf61cc178a2b3b562dfff3264f22006ffc333f82e5548c2b"
+                    "checksum": "6debca92d1d4512e9a9eb387eddf1cf6f54ae2cc73d2f28a468efcfdf917bdee"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_bash-x86_64-darwin.zip",
-                    "checksum": "3f33023ee264aa49b93c93ff016518154444a1353f1ff517f26b8f8020bc414c"
+                    "checksum": "cef0a72c76cc076c857ff9be5184f4d778e416122e6973115f9e74e9fc1132cf"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_bash-x86_64-linux.zip",
-                    "checksum": "3c97df00b63a81d5157c822438cae815a8b1dff10a692012797741b913ac6e48"
+                    "checksum": "72cffa18febc808ddf4f7abbf0facbac652c3877858772b955d7093b67a8537a"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_bash-x86_64-windows.zip",
-                    "checksum": "f6d280e6f8c461647099ea278f5046a51f6aa10ea78cc20974b8f38f440ef686"
+                    "checksum": "c320db53228e1f1e927e192f4b12e2711fcc5c4bd838531d58a3affc710d126c"
                 }
             ]
         },
         {
             "id": "treesitter_c",
-            "version": "190",
+            "version": "191",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {}
@@ -48,34 +48,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_c-aarch64-darwin.zip",
-                    "checksum": "e6eccb26f85368d1853aca9dacfb496961d2385142a8a133b02923ad6afd883e"
+                    "checksum": "18021a631e9bf26d1083307580bec686fcae492245d3026b8137dd265ab1ab20"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_c-aarch64-linux.zip",
-                    "checksum": "63a8bd59343cef0e225f905b2b3cb6e723af31ee1ef0293f3aeea5cef7c7fe68"
+                    "checksum": "ab8c2596d8eb81d1248ea536c8e05e1e79bd51ddfafbe922a4ba0c2fd4df17d1"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_c-x86_64-darwin.zip",
-                    "checksum": "e61770c6d484b5f528db0a223fc43015a1cb9c6cd17c2b993592cf313548f4c0"
+                    "checksum": "cc656d4967d879aece2f06d73e9657f7f60f47961ee617a7a49ee9aa19ea798f"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_c-x86_64-linux.zip",
-                    "checksum": "035672ba5163416d5c60b9adb2e2352b2e42359f195d4ee00861a86705c7c704"
+                    "checksum": "efaaccddebb47ad546dd68e7435b92175c3470107a86219dfc14e0e4b1fb21f7"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_c-x86_64-windows.zip",
-                    "checksum": "02887f4084a7d46537ce481020bc88b645fa06d0e7a1e8a8abdbc980536051f2"
+                    "checksum": "26055e28199ca8537298ffb7e68e3efbf80aaad9985595942bc2388f5f1499cf"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_c_sharp",
-            "version": "176",
+            "version": "177",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -85,33 +85,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_c_sharp-aarch64-darwin.zip",
-                    "checksum": "0b86352106b22cacfeaa2cee86d0d1d14487b83ed0be0d03b67948d40a77da31"
+                    "checksum": "a4db73a0bac2760a48fa18e8a6f0af419f49bb05727ddeb5cbd9a85df5779258"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_c_sharp-aarch64-linux.zip",
-                    "checksum": "e4f3d562fc9e7be3dadfe722021d1a39fa6f097d99d985cb742136ba3bda51b2"
+                    "checksum": "6fd45a8b07b5056fdd59c7e77149b845af2a323ffa2eb00faed05db78642126c"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_c_sharp-x86_64-darwin.zip",
-                    "checksum": "b123b259d35406b1fd305c943b0019072aa23dea89ef7efcc18ff8bb4270336f"
+                    "checksum": "71091a28d72940357de505ba5a5ad94a79cd753a9dd58fb702bc11c42f1ddd6d"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_c_sharp-x86_64-linux.zip",
-                    "checksum": "83c6b2f7c9924327d8ec66ec842c3bb13729c73c65bbe244294d0f8020bcfac4"
+                    "checksum": "48a4caf2502c165c839c1240136b317a031f6f4245735f855d2c85ed6fd106ae"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_c_sharp-x86_64-windows.zip",
-                    "checksum": "fe114f178632ef41591a893caac71f1920308dbaf5f333a6c6d49ab351c21455"
+                    "checksum": "9565cb149ae16bbc257ad5bd55c0f9e97c586f082a4a516838d0f59979aa312d"
                 }
             ]
         },
         {
             "id": "treesitter_cpp",
-            "version": "192",
+            "version": "193",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -121,69 +121,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_cpp-aarch64-darwin.zip",
-                    "checksum": "bcab7dcd23583251c113fa560850899e3b59ee822b7546f620f6cd22deb3a3cc"
+                    "checksum": "1d1600a91958b3be06bbbdf9e804dcd02b1a789911080099e433128e9ded8206"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_cpp-aarch64-linux.zip",
-                    "checksum": "5c22b844a852a3cd8ae6d58ea0f520624134fb193a8457f891f75052f3df287c"
+                    "checksum": "96036c724a697604462c759a0287bf465c8f1d85a9e6d5221808e18741e92fd3"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_cpp-x86_64-darwin.zip",
-                    "checksum": "ca2dc8bd9b19defb1d434edb099dfb7c1eb95a01721e497107d9789502dac4b7"
+                    "checksum": "fd8b50cc5b810115f880658ef0061b98878a034cc018f05f3ad37b1c450545fa"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_cpp-x86_64-linux.zip",
-                    "checksum": "fd8a2b56f3185d6a3f954f8b909e659f6218afb92946068485a428475da10747"
+                    "checksum": "8da8c347f3545af8305e548be6a8a3441193196945b6e9230a0483186fbe7e8d"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_cpp-x86_64-windows.zip",
-                    "checksum": "8b38d4a44c04b2b3e2ce2119d6542dabf96a8bb462beb898782493343ab99559"
+                    "checksum": "05cd8e9660cd7973da821842dd0abbc1137d62f4e5312e323195221553570007"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_css",
-            "version": "185",
-            "type": "plugin",
-            "dependencies": {
-                "treesitter": {}
-            },
-            "files": [
-                {
-                    "arch": "aarch64-darwin",
-                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_css-aarch64-darwin.zip",
-                    "checksum": "5e76f89993fdbd5e5f7c1844310f613a46afe486947837d0c88f614ccc4b50c4"
-                },
-                {
-                    "arch": "aarch64-linux",
-                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_css-aarch64-linux.zip",
-                    "checksum": "31af90bf82bda07f274d99eac9a9308289fa1632361408c0c56b9114f82c8ab7"
-                },
-                {
-                    "arch": "x86_64-darwin",
-                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_css-x86_64-darwin.zip",
-                    "checksum": "69f73696abce6cea6cbb6029f3065b2d4c8d4b2c04e5d8351d14fe1c58af1a61"
-                },
-                {
-                    "arch": "x86_64-linux",
-                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_css-x86_64-linux.zip",
-                    "checksum": "60d4eea248d0dd683bc74528a779144a844450b2318cef55efc4f354deb36c71"
-                },
-                {
-                    "arch": "x86_64-windows",
-                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_css-x86_64-windows.zip",
-                    "checksum": "b9dba086b0aead788acb6d26a0de1bee07fb7e01cd4433ad28caee42cd4adf82"
-                }
-            ],
-            "mod-version": "3"
-        },
-        {
-            "id": "treesitter_d",
             "version": "186",
             "type": "plugin",
             "dependencies": {
@@ -192,35 +156,71 @@
             "files": [
                 {
                     "arch": "aarch64-darwin",
+                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_css-aarch64-darwin.zip",
+                    "checksum": "23843dd4482b21643c5930a6c1191eb08b752dbd9c91becc3e562ae6b788f2aa"
+                },
+                {
+                    "arch": "aarch64-linux",
+                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_css-aarch64-linux.zip",
+                    "checksum": "25c95d02168135b73fa3546b59843d61fa702c787ac4ee29207436a0c4706e04"
+                },
+                {
+                    "arch": "x86_64-darwin",
+                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_css-x86_64-darwin.zip",
+                    "checksum": "d123dfb64fcf2d3948bb26f830b56139d920b91bda95f79ceed942bbc24549c7"
+                },
+                {
+                    "arch": "x86_64-linux",
+                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_css-x86_64-linux.zip",
+                    "checksum": "41c9eb5613d07355a920245f2704d6061b227e1ec4d5425139fc5ee2b4241e9e"
+                },
+                {
+                    "arch": "x86_64-windows",
+                    "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_css-x86_64-windows.zip",
+                    "checksum": "7ee4c089662a8114d8a9d1cce7282d39b8f09207a50a72c76a8cd7b15a977900"
+                }
+            ],
+            "mod-version": "3"
+        },
+        {
+            "id": "treesitter_d",
+            "version": "187",
+            "type": "plugin",
+            "dependencies": {
+                "treesitter": {}
+            },
+            "files": [
+                {
+                    "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_d-aarch64-darwin.zip",
-                    "checksum": "dbcc5d871f644dc8588dfea1ab15a1f27c84e0b76798bd3a46836101c165861d"
+                    "checksum": "5456bdb328d2a36f01751d9209dbf04e1050ad0c59162d8e5121484ef2b1d9bc"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_d-aarch64-linux.zip",
-                    "checksum": "99b92889cfb2096c89a5b5b411f476faf5d8a0834ad20752e13d4be714167b50"
+                    "checksum": "621920fc36b297845e2e6884ace4feb81d90e206a1d028ceccdae9e24ec48b43"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_d-x86_64-darwin.zip",
-                    "checksum": "30541f24b71f9f27804a1b8c6d45a4108497ef18b13b69667524994ccc81c282"
+                    "checksum": "d67bc47c443c31fb1e828c18ba129d053ba921a3b1fc3bed157f73feeca05eff"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_d-x86_64-linux.zip",
-                    "checksum": "99b6fe51534d4f43e60e360ae9ace629d94e3d5cc6089dc99e8d183790e697e6"
+                    "checksum": "1a62d5aab103cdcdad00d1cb8863c9ec65bde9378b1d6c803a081aec9e50bfae"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_d-x86_64-windows.zip",
-                    "checksum": "7aef77642edc2966721090bbeed87a7050e7e9246d2f9ee7491a795afc91b24b"
+                    "checksum": "61e47ff4ec73bc436b68ce8169d851da6cb5f6eba1e0712d0e207690cef3c882"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_dockerfile",
-            "version": "177",
+            "version": "178",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -232,33 +232,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_dockerfile-aarch64-darwin.zip",
-                    "checksum": "feca345bbb9e4be85c3aedbf2782edabd15b137309508101d534fd06640bed5e"
+                    "checksum": "552c6478a075fa52938766d2933cd94c58d01ee3b01dd720819718154f853d98"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_dockerfile-aarch64-linux.zip",
-                    "checksum": "66298bcdf870f91c07fa27455a261368cebefa5f3d0ff5894c34dd0acb00faf6"
+                    "checksum": "3d8878612659df54867485721c59efa8c97a7c52deb993f11241c8cde469582c"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_dockerfile-x86_64-darwin.zip",
-                    "checksum": "820b965a2e417c1dbf62471ee7f4de7b22931c82be7c1e4243788b48dd8cb9a6"
+                    "checksum": "0f1854d23688f56c00c3234fc9876a4b898ed48190af7983b3c70bd920cf8d55"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_dockerfile-x86_64-linux.zip",
-                    "checksum": "638c9dd6a991bf3fc44ea8d40aad908874f8801465a6e6937328ce122c40eb9d"
+                    "checksum": "17c4a4d87aa2f04fee874b590e3239e03fae344d45a3320b5d4bc4ed2b5ffa3f"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_dockerfile-x86_64-windows.zip",
-                    "checksum": "c1b9840daa6fb29d45401a4cb391fc568d8a7fdba0636866a2288f5a1d5900e3"
+                    "checksum": "a69f80a50e6ccfd30c93a285cf48003cb6dc7b8510afaed2d4d09d9dbd94322e"
                 }
             ]
         },
         {
             "id": "treesitter_ecma",
-            "version": "182",
+            "version": "183",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -276,34 +276,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_ecma-aarch64-darwin.zip",
-                    "checksum": "9aebbcf13021c47abe78ef0d146d93b2c58552fbd197e6f6623a8c1251ad266d"
+                    "checksum": "ae0eba0ab311cd88283dba509db0465fcb253b3750dd20d03f4e1bbe918a5421"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_ecma-aarch64-linux.zip",
-                    "checksum": "ca57a1221b0c071d31d0d1f0697e7cfbd0cd25d1649b91d113ddfb11db5f8bce"
+                    "checksum": "6ce2fe4fab22319fd3fd2833614bfff9200ad1615387bfeccf7b634d8a07c030"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_ecma-x86_64-darwin.zip",
-                    "checksum": "5678cbfb162a3541b9de5ef887eb22d7e334ade2c133a6a0dcc6bdeda9ddf9f0"
+                    "checksum": "7e00c1aaf3e81bac7029177f574bcb1796f508a1342e1033ef799b990be14103"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_ecma-x86_64-linux.zip",
-                    "checksum": "a80acb94296a0e099470515ba60682716caa7b27cf0f531245da0081e669c840"
+                    "checksum": "ded00c5382c182d5afb3b7b542872d547d2cd04ba571cbcaa15297e7b9b1d73e"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_ecma-x86_64-windows.zip",
-                    "checksum": "e6640433c6bda45567fe532018808024157a5d793adbf538774865b554bd65d0"
+                    "checksum": "de3006167fb6c1237646f22e2285a5244709376a2f001ccfc2ce0d5a0eab0553"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_elixir",
-            "version": "37",
+            "version": "38",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -328,33 +328,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_elixir-aarch64-darwin.zip",
-                    "checksum": "f2d924cc0f8fbc0ec7043235f338f727f07f10776af80107ade1b78e31e5adc6"
+                    "checksum": "853f7dc84b173f336a417254de9749396f7b96f1695b56d4d3ca8a32f3647d02"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_elixir-aarch64-linux.zip",
-                    "checksum": "54dfe76f4241c3f863b06665fd8e214bcafc68396f86d9c6091990f927290b70"
+                    "checksum": "6bcc91a0c736342e82763d67ae1d33a7ed988f3084f8be530c73b290ed96df64"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_elixir-x86_64-darwin.zip",
-                    "checksum": "267880f9f2de42ea41190997eb3171561fe1ab35f06e31390db428eddaab7b97"
+                    "checksum": "6e78a8b3ccb9c5adf263bae277f315f26c0bffd3d59b0ff0e09625981db11faa"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_elixir-x86_64-linux.zip",
-                    "checksum": "3af2e9c690085ca176af5188dd58858143353117a3dff75fa0e176875e9c939c"
+                    "checksum": "bb5a4053240e62c5362eed23481f130aba01a941574f6bdca25105c1fd809913"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_elixir-x86_64-windows.zip",
-                    "checksum": "1718afc1a5937ae2418af0e3ea68bfe40545e2cdd646c7379fa15452d7716a07"
+                    "checksum": "f0c56af2c0c4fa5009be154bc42b32f2e7de6a97857fdde4f0f997797a0ef278"
                 }
             ]
         },
         {
             "id": "treesitter_go",
-            "version": "188",
+            "version": "189",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -364,34 +364,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_go-aarch64-darwin.zip",
-                    "checksum": "6778d0310f6eb1592dcee3c3bd0f164148ac51c853ed904b2ca13a2912ed9e5c"
+                    "checksum": "b7fe788d2f4f1cc1e3fd00c79c8f04d05cf44270716862973fc6191ecc14be01"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_go-aarch64-linux.zip",
-                    "checksum": "7d1a5383eac85caac4a78c74bf06b010840ac029c3f9d98de186f458b777bcc5"
+                    "checksum": "db692dce8eeddf120ef7c45d860b66eaa4d83fb068ac0c7c794aaee5e5163ac9"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_go-x86_64-darwin.zip",
-                    "checksum": "09f5369b79b95cb662da12649e1b8edca1192b4bed6416deb0d7ce901f10f797"
+                    "checksum": "ba0390f91b33e0edbe9fa613058aa826368694b53694d1f5c6a9230fcff90a17"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_go-x86_64-linux.zip",
-                    "checksum": "eb727157e145fde4b38f15fcc084036f75a7db5ffa3f3a14298b4d3c8de05f4e"
+                    "checksum": "59046732ecb179b990d651fd055bcf1d7d3fc3503be02be1ae0ddb3f6c3906b5"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_go-x86_64-windows.zip",
-                    "checksum": "f967bc48f15b3624f2606b1ca01ef09b4fb7a599fdc1f0fc2629d3857fb18c73"
+                    "checksum": "890c590907960b1886bcd1f4548f2d025fe18218f6ec519b8118473079753ad5"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_gomod",
-            "version": "184",
+            "version": "185",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {}
@@ -400,34 +400,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_gomod-aarch64-darwin.zip",
-                    "checksum": "8b8ff947ed2a9e87db72e791fec2193655f1587576bc221b021a994141dcbe6e"
+                    "checksum": "5082badb5a84c4b875e11ed81c9cf9ee044dcb4806fe6182e52853e065c6276f"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_gomod-aarch64-linux.zip",
-                    "checksum": "1558bb9171362c28b463e7c4515265f941feb4750f888bc76ed9b42393990cbb"
+                    "checksum": "cf933cf77daa14aad5839f85931939f2273f69c025d3c60b91d51b241a9b84b5"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_gomod-x86_64-darwin.zip",
-                    "checksum": "b53c2313a3ecdd588e9e99fd9a615ebac0ae829c0be5d26fb335b8504a2b90d4"
+                    "checksum": "18d1463e48d9b94c54d6c45b3cc4071b3f9e351eebe5fcc0fe12588e989b7a77"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_gomod-x86_64-linux.zip",
-                    "checksum": "0aa2819650cbaa1e4ee66b1862ffde78c6f093ce62125652bb9c316217944a9c"
+                    "checksum": "285f05c61a3b5142cf548959c8480d5a549d5b252aff66180a0752ac323a761f"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_gomod-x86_64-windows.zip",
-                    "checksum": "e415e7a7d4d1bd59b66f23804e172bf1f08ae0aa43af07f5079a1f158c5edfa7"
+                    "checksum": "e8eda67d25a6eac53753570af04b3132ff6061b0f1c08acca4aa33bdb9b7f0c4"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_gosum",
-            "version": "179",
+            "version": "180",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {}
@@ -436,34 +436,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_gosum-aarch64-darwin.zip",
-                    "checksum": "076728042885a23abec85b1a0ebfd28e28a1c0dd4ff1aabe3aa69542a364664c"
+                    "checksum": "d833449b2ee8f26d18cb444f7387fc54b98eb5d8be92b38d4040f5238b754a73"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_gosum-aarch64-linux.zip",
-                    "checksum": "5b01902b41d8fa2841dedfb43f52b51f3055a867567046e3623b9dfa78197c58"
+                    "checksum": "68b66037d4d361a3494570dc6908ec50b67682c327efa83ba82a7191eb423036"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_gosum-x86_64-darwin.zip",
-                    "checksum": "b3f9b5e0eff517efacc4d1ad3fa4fb1578411061e33bba8d6a268282f3015d4c"
+                    "checksum": "8539ae3a9c37a3f491718f42b1ebf596a634448f3566065ec1c4dc8b0aba3e09"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_gosum-x86_64-linux.zip",
-                    "checksum": "21594518f23cc8818be34e1ea6cc9d673ac1d448266cc3ba89d3173e74ef0026"
+                    "checksum": "7b45ad688ace6adaa079a05c7683e42e3e2627084723272846a792932e7afcb4"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_gosum-x86_64-windows.zip",
-                    "checksum": "450ebc8564b1bfc1e3415ebd873766b5a67954b630c2af8be34fe8464a362159"
+                    "checksum": "03d5c4a92577d00963a41e941d0e5bb73d80ed72f1ce799e64c65475fd021d0d"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_html",
-            "version": "181",
+            "version": "182",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -481,34 +481,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_html-aarch64-darwin.zip",
-                    "checksum": "8d155ada582093c5d5a96279e99342f537d27810a6e27f2264978589c474788b"
+                    "checksum": "22e0d766b6011c993d42d6a25b62abb703285afc171f94e9a385714daee28644"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_html-aarch64-linux.zip",
-                    "checksum": "414169dfb9efa81449fa6572a700f519b1cbd7e90de1b4dbbc453d7a6995e09e"
+                    "checksum": "348bea7c0d942b8e4c9e9d670cd36e36400c7dcca1ba252d4e13405abab1708c"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_html-x86_64-darwin.zip",
-                    "checksum": "e13a76a18131f4aaa1150560baac6ac3c0d2e29f3ebfbcde7db0c4a01e64e233"
+                    "checksum": "2a169aea289946b864afecb4825f735c990d813230f98e90237e7e3d6919e0ee"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_html-x86_64-linux.zip",
-                    "checksum": "c15ae3c3fb8fe61d9ddb4fce3044eb8623b4c622bbd6007da9eb9f2ec150bc8e"
+                    "checksum": "f6430e95db05dbef30222b62d01e520d8188b3b2c24ec2eb7917660d548df1ce"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_html-x86_64-windows.zip",
-                    "checksum": "acb2124d9a131c0b5ea0a74fe01a0da839756b239f4e1fae17d1487d2aebaed0"
+                    "checksum": "866f5c29ce795c024bc267caaeb76ea9c10d64e94aa26398cba31f58b917d1a4"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_html_tags",
-            "version": "181",
+            "version": "182",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -526,34 +526,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_html_tags-aarch64-darwin.zip",
-                    "checksum": "017fb7f3683cd3f65260e04fb61b43294ea9fb27bcdfdf60e8257c581ddf9008"
+                    "checksum": "e75b0ad2298d4a254e421b401df9970ffbaec822a10aae4429b06011f1e57434"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_html_tags-aarch64-linux.zip",
-                    "checksum": "e37e646ddc54973f4ad13cb7e4aec2ada939f9219f3021cc8691831394022f6d"
+                    "checksum": "5ef11317172cfe261b5159f2aee654a1be419a3df30653317e5f8d6013fb472b"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_html_tags-x86_64-darwin.zip",
-                    "checksum": "43e86df7b8da1543a9b606958df3115d56c57937f2096cce0d2058aa9097b4fa"
+                    "checksum": "a8566f058e7235277fc66ced78f1956203fdbc82519eb5d84c52cdd36f357b51"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_html_tags-x86_64-linux.zip",
-                    "checksum": "3cd3b3e97a2ea46041046fc11b2e8281414ad3c806bf904e0df58429928ebee0"
+                    "checksum": "4eab59731a73e40b8747deca693fd73875361ee84d42ce0758bb5f1219eda53e"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_html_tags-x86_64-windows.zip",
-                    "checksum": "b4954b3faad2b7cb008c31de501cd4b1702870fc60607844f6416be6b805c4fe"
+                    "checksum": "46d3182b7d0835b0442c6ce1f3ba5a9f6dfd9d12dbc7ddf41cc93653361cf700"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_java",
-            "version": "176",
+            "version": "177",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -563,33 +563,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_java-aarch64-darwin.zip",
-                    "checksum": "d8bd2919f92e54d95596d227ec3ff3f35e0bce9d0138543df9bc101e2e0de3c3"
+                    "checksum": "bc8472c696608576de1cc229937835b8995f741840c394396963908aebd3710c"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_java-aarch64-linux.zip",
-                    "checksum": "e6dec3fb14c974a37d8b041a2dd0e0ec723e8917a1d295c235f672551efb4f96"
+                    "checksum": "ac9fcb49094df008d82d9a48fb3267e04496f026841978d7863afbd92093ca65"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_java-x86_64-darwin.zip",
-                    "checksum": "5d7d3232846027fd1f5c0f07f5707caca8b80f51aae7fd53a3ab144f2c3ca53f"
+                    "checksum": "cd2ff2b141a05b7fa962a8352ba4e657be45b4f6980af0a4295f9ee90a1a691c"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_java-x86_64-linux.zip",
-                    "checksum": "c48c0bb79cf1d548e36c2be4f23c73047cf6a7ad2815512e88cdc7268386524b"
+                    "checksum": "6591558f1b256e8effb0ea4d891accbcb21bd8880739e1710258720e7febed0e"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_java-x86_64-windows.zip",
-                    "checksum": "cce25fcb097339beefe941fe2d6fc40edb43417b72405fe569cc40bdd012a7bb"
+                    "checksum": "8a337193d96875ce7d99315d12878757fcd0c9151d07005f8a887d04cffd7665"
                 }
             ]
         },
         {
             "id": "treesitter_javascript",
-            "version": "185",
+            "version": "186",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -607,34 +607,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_javascript-aarch64-darwin.zip",
-                    "checksum": "24bf41fd5993bc5108eb0f55b99c814c3afbcd6692e849222bbe197c78bffa78"
+                    "checksum": "bc322871c34eaa6d96b01ba6a753238107129b5bcbe7c672d9b4ce8ea319e931"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_javascript-aarch64-linux.zip",
-                    "checksum": "a6afe64e894974828237ef411733b1f006e39b9cf9eda25a0bd9b513af360757"
+                    "checksum": "131056064dd7e1a02fbe74038e2957dade0273b3114fd8d969cfc45699184697"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_javascript-x86_64-darwin.zip",
-                    "checksum": "81f2f940d0ffbe0b17b7d5b2a561f2f9a0a32d14d88ac7300c1414cd321e3921"
+                    "checksum": "160c581081000189a888a58ad31698b147006c1ebfa8f05eb7d3f6679c530dcd"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_javascript-x86_64-linux.zip",
-                    "checksum": "54b8251c1185049a14e19acaf2807d901d4a7441c6a74d0890de9dbe2fd823ec"
+                    "checksum": "94353686d2cdb13513eade00ee7e6c72ba5df89f50f7ade504b199f9f9095aa0"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_javascript-x86_64-windows.zip",
-                    "checksum": "57712f188ed652dd55e6aed8db83502a2a270b06c34c2c418342866dcbbb27f1"
+                    "checksum": "aac733ac3a702915344d41861e44a2fb5dd826a6cd8bbca330c89376c911a00c"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_json",
-            "version": "176",
+            "version": "177",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -644,33 +644,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_json-aarch64-darwin.zip",
-                    "checksum": "cc6eb0fbd6b8f8e7744051bd6def69bdf634327df9d19cd36d02260b02db6d75"
+                    "checksum": "da0c5288399b2c859292391a641a235d343ca633b1149e252b6af42a25ae8903"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_json-aarch64-linux.zip",
-                    "checksum": "c86fe416ce48f21bbf0befebee59f1089fbf6998ab65d67885e8a7eff0557933"
+                    "checksum": "e02a0d97e52587c2ba1a73300e2853ec065ad93e9b453f952171789330342f30"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_json-x86_64-darwin.zip",
-                    "checksum": "2975b7a8c94b0ab3504b1eff8baf87666a045f79590fa2b3338414482d37ab4a"
+                    "checksum": "c0bf240c8f7d9d873d0073872173dfb51a1fc96734acc524d3b324c528a8dd5a"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_json-x86_64-linux.zip",
-                    "checksum": "c0d567e587aa940ebe638579920f781d1242a2cf9c29e0d2560cca4e2ee7a738"
+                    "checksum": "273e5822b99dfd7e80e8478323c14b6682669da76d3fe812ee968a4a92997f09"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_json-x86_64-windows.zip",
-                    "checksum": "b6f4e817f3c6ce194367e8feeec1ccfd115c0ebbe86663bc17663949499a2144"
+                    "checksum": "72ce95659304b46846eff3d46a3f8db7288c1bb895f1dd3f393f6dda1eabac83"
                 }
             ]
         },
         {
             "id": "treesitter_jsx",
-            "version": "180",
+            "version": "181",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -680,34 +680,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_jsx-aarch64-darwin.zip",
-                    "checksum": "9a101018e8722db146db9232106b7ec0182989193e37779eaa529800086bec81"
+                    "checksum": "fd4f3ed163523abcad39355c87e22fc2383840e627a26e31b681fb8f0bc73794"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_jsx-aarch64-linux.zip",
-                    "checksum": "df655f3773fe8d1dbcd62378e5e81e8cd78b79d4b8a476393516e280369164ee"
+                    "checksum": "8d17ede7d4e3b7376340e50d6f0ac40ece804a6f1ddaa76db5e876ad30f8eca5"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_jsx-x86_64-darwin.zip",
-                    "checksum": "1372b69b75c74d7d4942fee4a70ca9e91705f88f4689245f2e24242dc0403ba7"
+                    "checksum": "73d407f6ec935b6cb8f999f55cfa07d301f99421efb1b81a4486a66ea565e2b9"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_jsx-x86_64-linux.zip",
-                    "checksum": "b3d3d8489a6cd7f7242f3ab2b7fc9c7f74dccf1d2732868114b5146c40552e62"
+                    "checksum": "42381dd2db32beb94af41c18b311c422c4e3d1c007d8af61333a1a9f31af732a"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_jsx-x86_64-windows.zip",
-                    "checksum": "7f4bd3ce22ee820f476c6f56d9404555fbba140022cf4e1955e10953577778c3"
+                    "checksum": "f4661d2f17e7cd4925b1a28836cf25f96c1507ba608d480ea902a08a69e39861"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_julia",
-            "version": "192",
+            "version": "193",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -730,34 +730,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_julia-aarch64-darwin.zip",
-                    "checksum": "d12601182d645b7a955c6c918db78f6263b95580d5f1ed8b873cf4115416713a"
+                    "checksum": "fc661bfb2a6d288cebc4647f835d0940fa563d81aee48be720aaaae739a4b1ff"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_julia-aarch64-linux.zip",
-                    "checksum": "647826b574a44d7b8f161df534518a32833ee2c8c93bb911d31c1ec7ab36b1f9"
+                    "checksum": "42448a953b2e157903deee136415b4b4ef7ea2915a8dffb112d9a052be4979f0"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_julia-x86_64-darwin.zip",
-                    "checksum": "effa7cba7f3f0f234de9c1f3eb672b37a17cca106aca1236fa86848ad4bc5704"
+                    "checksum": "fd04266dd6971742c2c1a0e3406973287855de7a0e5f56c4dff79de680632a44"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_julia-x86_64-linux.zip",
-                    "checksum": "18f95202d10fdcc98322680c316b5077262480dc3039e97e3245599d62771355"
+                    "checksum": "37b49857df6c60549df2a5c9ce17e7e2a92fdf8489fad8b33001998296b0b96a"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_julia-x86_64-windows.zip",
-                    "checksum": "ec6071aa651bbac2846982bcd2bc7240ee4586509c799435e46dbb27e57f5354"
+                    "checksum": "8dad6acc3a5b5819e7856b31948e1e53ce1f5beafe426d0b625d914566c9a61d"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_kotlin",
-            "version": "177",
+            "version": "178",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -768,33 +768,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_kotlin-aarch64-darwin.zip",
-                    "checksum": "2fe1b6dde671f4f9df7be549bad132d095256eca2966398cf838d9bbd0710c45"
+                    "checksum": "3d09d790dbb32cea0ef7e666297c9edcefa620645f22d4d31aced8c72e52e9d4"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_kotlin-aarch64-linux.zip",
-                    "checksum": "3987d0dc013506eba86d7b3c5fa25a34452e0f175107fb94505188551780f313"
+                    "checksum": "35189f18128b25754036f1a4932951bc7df00910fa49223f3769cfffe1d18d91"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_kotlin-x86_64-darwin.zip",
-                    "checksum": "f7f2f6ed2923375e9715bb743e62f7aec19f5f1cb83ab78e758eb4d9cb56b07e"
+                    "checksum": "96709f489765b1a3e514e49d6fc24b1981c8cc1538ac1dfc5d69e072f62aec3b"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_kotlin-x86_64-linux.zip",
-                    "checksum": "ac1c1a3112221b4b74ebd87e4769086dbaae65071b04e74dffc30db53678fe92"
+                    "checksum": "0f2d3f60e6acf6e86661c35d27f5546c66e4750371606023782282c3f5b50a36"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_kotlin-x86_64-windows.zip",
-                    "checksum": "ae4c9eb2cb7fb5c99ceca9bf14ae83e3bd6e3ce6607cf2ca006322f47c9b6ef6"
+                    "checksum": "ceec50662442b3085ec3138b87ba2c129ac701574beab145d19c655b01b70245"
                 }
             ]
         },
         {
             "id": "treesitter_lua",
-            "version": "185",
+            "version": "186",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -804,34 +804,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_lua-aarch64-darwin.zip",
-                    "checksum": "cac972f7a61992ecb0388b4e8a36fdd55a401c0faa45f81edd5cd6467bf1a670"
+                    "checksum": "90d8faf0168399e44b4778b5a5b34776b6b23ac82d4defb5d41db51ba4ba0f3a"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_lua-aarch64-linux.zip",
-                    "checksum": "0a2c426e0055d46e5ff2962c7bde19efbeb34f687400104426411eadd02c1c66"
+                    "checksum": "e25337023f8749e0dc4fa98d1cc0daf1747f61a6f2b93dd35d82b7e89bc3f457"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_lua-x86_64-darwin.zip",
-                    "checksum": "f4db88fc225934a48a6515b7a85cb54aa5dee4b63169f1ac541e78a0272dc44c"
+                    "checksum": "9a996a4d67fd9be670620fd1bab1d5fd6306883eee7025597b0ac5852a590a5e"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_lua-x86_64-linux.zip",
-                    "checksum": "fc601c4b1e5660b96fc6037bdb7149e727e174156d2baaf66465a9259dd4ce1c"
+                    "checksum": "4cadfe1c650e065d4f89bcde9e63936a11d14f2f15c15487849115c464f62f04"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_lua-x86_64-windows.zip",
-                    "checksum": "5b1e13ae6835e6be004436e1622422996e434dd45af0669a113ca3e455930aa2"
+                    "checksum": "ff64f0b4d569bd56aa146888ec565b2448544349f95d774b060834733b30444c"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_markdown",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -854,33 +854,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_markdown-aarch64-darwin.zip",
-                    "checksum": "bb8736e9f675f2ac174a21bf18a55172b8395b73c61af893be9bfa720568e50e"
+                    "checksum": "f4601a882b9e5f1bad39d088b56837e76e0a1c03999c0e0dc13b52383af74e9d"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_markdown-aarch64-linux.zip",
-                    "checksum": "1320235fedc35a9c97c3597e7d2e8ef8d601fd4cb8bb99e221ecb191e9612e51"
+                    "checksum": "95f11ea29556020efb9b181b8d72d04e2c8abdfafe9dbda6c5588bc941473d93"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_markdown-x86_64-darwin.zip",
-                    "checksum": "ad017c5f536e50be846b43adad8c045341b80377cb28ff1047cc8831be0a679f"
+                    "checksum": "827f40a771cf14890aed13fea61cc7d71fbf2c26838089337d6a5214014d78e2"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_markdown-x86_64-linux.zip",
-                    "checksum": "ad5bda1bb070d0c3769f62bf723c802037f3ef711d214b58b11fccbdc757d8f7"
+                    "checksum": "d7bdb9d6c685dbb0fa4fb0cb482e3a8304f83a678d357a85fa01961435c9634b"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_markdown-x86_64-windows.zip",
-                    "checksum": "6c6f84968ce8d59805affa061c5659658b8777b3682ede2429b53ef5479bb21e"
+                    "checksum": "c892c25bedcb76b4dd7562af12841f89bf6dcb932c4710f0a73cc9d46a1e27c4"
                 }
             ]
         },
         {
             "id": "treesitter_markdown_inline",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -900,33 +900,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_markdown_inline-aarch64-darwin.zip",
-                    "checksum": "8ee44bd301fad31f365cebbcfa1a6b2737d91e06845340e10655ec80abda13e9"
+                    "checksum": "0b80f673ee2c2d970a36c6af8c6c0563aec9c6500cef4a9492382fb92affd6b2"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_markdown_inline-aarch64-linux.zip",
-                    "checksum": "5b0378a1c51a7c89d0dd6dd31bdeb644d2e1d677c61075b49e2f29baed2eed47"
+                    "checksum": "977294f30fd3833f56087af626d619bf891fd9e5c503af8b767741cd56c94c6d"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_markdown_inline-x86_64-darwin.zip",
-                    "checksum": "6aa40d772071eedfee579fbb80b00a0fd7a7fe5168fa0e9e3e04fae579a9cfd6"
+                    "checksum": "63094479f0f0393bea9fa7fbec3a952258f35bc65d76502bf2f6160f2fd89b43"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_markdown_inline-x86_64-linux.zip",
-                    "checksum": "891445abd9db13f99962f1a83ce6cbb0bb4416bc822f05caed3fe4d1aae52194"
+                    "checksum": "4de1035b00b5c5cbd3d0bca25c1485dd0b450fb849db42ef11f3f610680b425d"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_markdown_inline-x86_64-windows.zip",
-                    "checksum": "bd58bfbe932fa174735d2e6eed8f871d3eefd88328fe94273682c3d18e5f295a"
+                    "checksum": "b56f36942a4a75906b726e3bb5f1aa68623eec3bdf8b50699158c07598630cb7"
                 }
             ]
         },
         {
             "id": "treesitter_php",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -949,33 +949,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_php-aarch64-darwin.zip",
-                    "checksum": "a3afeccda411e806564c11b91102a983fcfe8cf6696ad95e998e085b45567011"
+                    "checksum": "443d13e715cc89d02d245ff3298a3d17bf80c45bf4c69de5285210fe670f307f"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_php-aarch64-linux.zip",
-                    "checksum": "4f6258fb1d3f3a97446353ba8eb113bdd448efe8f9badac5c89d78ac01a44f43"
+                    "checksum": "97c30908a08f1e251f4ecccb5bbf28014e32c30b296ca44ea708a8f8ba5e8d88"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_php-x86_64-darwin.zip",
-                    "checksum": "e6b343c90bb5f24eacccaa85e9cf08073a0964d1090caffc57c967f9a86c758c"
+                    "checksum": "17255c0025af2bcd687a68edb64b6b8803943e51c4c00e2d4a0153672cd1b0d8"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_php-x86_64-linux.zip",
-                    "checksum": "44602bca39d452ac7159fbb03cd9c9ae1fa40db580daa1167ceac29c91b1f060"
+                    "checksum": "73dd6c579d12be0f345951b18754905157492a967963f4004c1cb5729a5ac1b1"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_php-x86_64-windows.zip",
-                    "checksum": "c622475fc9e9487e12a85ce13fcf2e8b15a2de4edbe78cf87d97317d030bf36e"
+                    "checksum": "f91232323b6ffa65932f9632268023519e6c043c1da6f4c6c4d7ea2740488058"
                 }
             ]
         },
         {
             "id": "treesitter_php_only",
-            "version": "177",
+            "version": "178",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -988,33 +988,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_php_only-aarch64-darwin.zip",
-                    "checksum": "1efb1e8fad57f2c4ce7eb19aebc360ee19f72e134f50505cff22204ee67e7371"
+                    "checksum": "34748c7daee387f4c01cda2ae143f406a20973884ed0f34e2805674bfcd41354"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_php_only-aarch64-linux.zip",
-                    "checksum": "79dd508e3da9ffaf26b8137138254cf402f4ac3814dedc76f7f9e1de307a2ca7"
+                    "checksum": "02e5351deb7247a0d473c7b46c208d81765c4d8a50cdebcf0846509f042611f3"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_php_only-x86_64-darwin.zip",
-                    "checksum": "da13bd592a382e5b80b21d0ba6b585783c5ca2a5b0dd3a984a9c5eb7913c580f"
+                    "checksum": "6869a446b2091a131cad6754a4a23c79b282156ffd87bd5f4e5e0579b7cc35ee"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_php_only-x86_64-linux.zip",
-                    "checksum": "bb0ddeb64f8970de9327013799494cd8403d9960c5935dac219731c5f178a944"
+                    "checksum": "1147187d667768c788f49a034a33cb214dd1ca533c5fdebf765aa2e7928d6c20"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_php_only-x86_64-windows.zip",
-                    "checksum": "b89475cf43a41be385464ecfa376817208b1997b868d7b4991093653a663f1f1"
+                    "checksum": "bc95202a09bc3a970580f18496d8b4fa39746e0727f1cdf6069ee847d4419232"
                 }
             ]
         },
         {
             "id": "treesitter_phpdoc",
-            "version": "173",
+            "version": "174",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1024,33 +1024,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_phpdoc-aarch64-darwin.zip",
-                    "checksum": "a4d6611d35b96f7290620357cfc9ce18e4d3468da7c452d874d1f2e900417929"
+                    "checksum": "b1e36a4902a676e4c1ef82a9a961a60e5d4b14e3800650f71c41eea91ac63c46"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_phpdoc-aarch64-linux.zip",
-                    "checksum": "a61fa70a16fd11e127f8d5ad647dc08e5e86854e5723ad1a80ca0da443e579cc"
+                    "checksum": "036c39a1c703d8d6118a9d3b39e98500226c8806fdb2f7cbf442ddb2ed3d65c1"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_phpdoc-x86_64-darwin.zip",
-                    "checksum": "25d17a4ded127a8ec2f2a4eca7ebbfe38fc4740971dc64555ce60f7376fbb842"
+                    "checksum": "6dba9767f6fd813bab35c252762aadfcadefa5ed2cc53143b87bcc1d744a36d7"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_phpdoc-x86_64-linux.zip",
-                    "checksum": "f517706a34259c89946261e203d94b0b7544985fb1d8258fb69767ee6d59f29f"
+                    "checksum": "2d4c75a07dc427b957d8e6fdcebaf5fb0eb94976836cbeb01101cead77c3994e"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_phpdoc-x86_64-windows.zip",
-                    "checksum": "f3abe6b68ed9eedf4ac93b10fad52ef95198200097944ae1d4c0ee01555bd235"
+                    "checksum": "aaf50c4a1212696b0c1ca37ff3dd928b9b81b97e155c045b2b1e26efa3e0a0dd"
                 }
             ]
         },
         {
             "id": "treesitter_python",
-            "version": "177",
+            "version": "178",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1061,33 +1061,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_python-aarch64-darwin.zip",
-                    "checksum": "64e5302f003bd878b0c0ff8f8b584f18d31deefabd23cdcee482c12f505d4ee3"
+                    "checksum": "94a00bad15af5bd7d0cb821292cdba4c02363def403b66e45cc9378c4f7c44ae"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_python-aarch64-linux.zip",
-                    "checksum": "292a8491234750216c57235a59ac481119bb52e990d10b74555bf98ec5a87b3c"
+                    "checksum": "66028116819d84f9f4a6af874b1bdfbe27e34aca0893757d5ebc4c43a72301b4"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_python-x86_64-darwin.zip",
-                    "checksum": "6cef4b177a8bf6ee72573395f03ce8fa435323a0cdf6695525632a62f8fd3c58"
+                    "checksum": "04de0058b488aa5903085ebe93e1de66bad26c161c8020a35e6cb600147ae741"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_python-x86_64-linux.zip",
-                    "checksum": "385422a009ff9257b9daa6387c9852108484a862a49abee1536776c86e317814"
+                    "checksum": "2d3877766ac954cbfdc8e7ce40522a0096cd93dae5ae1ebf299cbdde078aa55b"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_python-x86_64-windows.zip",
-                    "checksum": "269c3b6d63fcf08bb9fc4c47407a8a45d3b5c172a559217f1690aac11b40b178"
+                    "checksum": "d07814fdd0440a1c25e06d569761ab97b0cf6fa926915077fc8b87c7376482f7"
                 }
             ]
         },
         {
             "id": "treesitter_regex",
-            "version": "176",
+            "version": "177",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1097,33 +1097,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_regex-aarch64-darwin.zip",
-                    "checksum": "7a367868b589dc525684513ac6ccc6ccb2d962a538afe5713cd41a61265a7938"
+                    "checksum": "88e4c1e34e69bc2667d485979715ffc5ed9172d5ec1d7cb5adc679319d6fe21a"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_regex-aarch64-linux.zip",
-                    "checksum": "e6cf005590d2b400021c752e5286c50a5098dedd6cc3b64d909e8160dac8da8b"
+                    "checksum": "6b6030a8072a0cf67fdbaeb25bab5ce0cd00414c08e6a6d49f44719fe95e6ce2"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_regex-x86_64-darwin.zip",
-                    "checksum": "ee2050a8a64fcfed33b2d990b1fdcdbd45878b5fa84ce9f8a39711546f0a3c06"
+                    "checksum": "776aa4d9c2d4b5047e23cf4c688e433acdff655c8779e5cbf9873c3684fcfd64"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_regex-x86_64-linux.zip",
-                    "checksum": "f2dbedd665302b1a3cbe992cf288f802c98d9fb9b0d9025d1ec570bb790b3b41"
+                    "checksum": "e0893aa0540c3f00b3d8d9ae04daebb370f10b47c15ea3b38161f571bbd8cfce"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_regex-x86_64-windows.zip",
-                    "checksum": "4ba8e8201db6645c624d3e01fc6ae1b4614f88eea2665d6a3e3583027119cb1f"
+                    "checksum": "49dcc315bc35ed392c77158d4e51e73d640f8d491cff4bca1b4d1b210153e4f3"
                 }
             ]
         },
         {
             "id": "treesitter_ruby",
-            "version": "177",
+            "version": "178",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1134,33 +1134,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_ruby-aarch64-darwin.zip",
-                    "checksum": "1fcd36ebe5501190af4170e9bd5a3d2a464b2734c1b815d12590106c22d276c8"
+                    "checksum": "350ea908ca3049cf325a6d0fee0f9eec93d0be7f7b74697473fad842bc6fa633"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_ruby-aarch64-linux.zip",
-                    "checksum": "f3e9c508ea00fbdad887f5a02f43900a893796c4f38b4caf8e458534664f98f6"
+                    "checksum": "5f55658421053ac8006f83e3f1c345b099beb0c4f1b4889679791378b386bd1d"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_ruby-x86_64-darwin.zip",
-                    "checksum": "466f7c6dfd9ab923e4a67f312438f237bbaed415c0d7085eb880b290a4bab209"
+                    "checksum": "65e1f00f0d522686f9aca6c66cee8471b812e947d5f0b8cadd191e57eac6e381"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_ruby-x86_64-linux.zip",
-                    "checksum": "6042071f9d33cbab36ecd5278874ab58f4c1521105edb7bb5264428be8b4b00a"
+                    "checksum": "44ea22fb71758306b42a54af58529d41f9d4ff0bfa24505bb74e1caf22fb4486"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_ruby-x86_64-windows.zip",
-                    "checksum": "39e18219d0e542b50d952628207dcb1cee89ee339cb5c4a208b92c5721ee4e69"
+                    "checksum": "76128df10d60389493f898fe9dac5d39699a3dce25b2491436aa8e246b818618"
                 }
             ]
         },
         {
             "id": "treesitter_rust",
-            "version": "196",
+            "version": "197",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {},
@@ -1170,34 +1170,34 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_rust-aarch64-darwin.zip",
-                    "checksum": "f9e025008fbd8da8e73f91257dff036fe7c5e00207035e8f4f26d34dc7aba260"
+                    "checksum": "96f16f9467bb1ecd50f12e42d7e167fc092c3f1b75897be393d3e4847eda6593"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_rust-aarch64-linux.zip",
-                    "checksum": "31689bb6c8071a0306802d38e3df5c93bd30d5f980849b0a37b83a4b63feff7a"
+                    "checksum": "bbf362a213b7d01b20bba4b43638c71b829ab5ca1979a30f374aef689d486f31"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_rust-x86_64-darwin.zip",
-                    "checksum": "116c326398aa692f8b3a21c22e42e4b3cf161fb2aaaa31f87837300a857d469a"
+                    "checksum": "d2aecf0a125f8586f1862ffab06f0905e5c26023b6144952e0f06f44945a3e93"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_rust-x86_64-linux.zip",
-                    "checksum": "395e86251acc2d5894d588eefd7a6398c231206cabef13392e6e08d0f84a95f2"
+                    "checksum": "5967ab5dc381c2e1f2a500c05110b11023da087c2b0c4028dda64ff7584872a8"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_rust-x86_64-windows.zip",
-                    "checksum": "23968d4ab07850ee2729ac7c5dffd1664f754a48bffa720418573cf9d855141c"
+                    "checksum": "9c53820e07c1b07922cb1076b7e158ae09a8ceb4073264014076b55004f12d5f"
                 }
             ],
             "mod-version": "3"
         },
         {
             "id": "treesitter_toml",
-            "version": "176",
+            "version": "177",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1207,33 +1207,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_toml-aarch64-darwin.zip",
-                    "checksum": "7cda625fbf065735f09558c65d14e3e358df9518d96641c079bddb7912c193cd"
+                    "checksum": "2f91dc49a9fb25b56b84364db23611332253dea8016f786a6a0ff10b58c85bf5"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_toml-aarch64-linux.zip",
-                    "checksum": "23d051ff41d48f3c1a3e028cf4457a1645c98bdb80af3d7a651abc3a97edc0fb"
+                    "checksum": "428a9edf9197481387befe80c924878b71b345d3d82f80f64f9490bfad3db22b"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_toml-x86_64-darwin.zip",
-                    "checksum": "487929d40392da9eb4533fe6abceba91a3e26d9b6619e49dce6aceb76a42a10c"
+                    "checksum": "85d107e02368cb80c511fba4af8c426838e461aa8b817d914f0d95f994b4dba9"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_toml-x86_64-linux.zip",
-                    "checksum": "a77f533c6b232911c5a222252dca0b883bb8162d4b39f62aca7a42d20aa9593c"
+                    "checksum": "081951182ca7184b853bccaa982843729eac7718f5f0bf4ab83fec194d94cf4b"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_toml-x86_64-windows.zip",
-                    "checksum": "5484045f2426cfe5bf298d0daa5cff390153a6222105ae6230104f435f94792a"
+                    "checksum": "20cc015b21a474c1fa06aae7fc47aa72dd5648a0587231df9261cac22d349b90"
                 }
             ]
         },
         {
             "id": "treesitter_tsx",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1254,33 +1254,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_tsx-aarch64-darwin.zip",
-                    "checksum": "072bd8cb5da5eb127f3746ace30798870a880a20bad2ff15bf0cdcee1d047603"
+                    "checksum": "05e58c84a039abba21f02dfb865dc4db0e26eb95311d81bc2fc58ba027a2b003"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_tsx-aarch64-linux.zip",
-                    "checksum": "1a00c046577a960210da4e54e7bfa32df69b6178b14970395b56b496cab9e825"
+                    "checksum": "22ac48bb74d324fb4d6acf905ad563ce8b74ed5a985b85b69ea4d731e2c43a11"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_tsx-x86_64-darwin.zip",
-                    "checksum": "226983aef5e6285ff8025f7e63bef1fcd917a68a07bce2530f8872aa10d199d1"
+                    "checksum": "7b609fe67c31d2a38eb5bd05e03fd1279b52cfebe0e8a09a9b10115c425e0d6e"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_tsx-x86_64-linux.zip",
-                    "checksum": "9f96b1b890ca9ede0ff55c55ae5e4701bae14364f57c7852b531a120ac33d6df"
+                    "checksum": "3a009c0e4a4f39f9c6fb5e103b2fadb1254ddd98b7e4c0e8fac38ace9b898df3"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_tsx-x86_64-windows.zip",
-                    "checksum": "d98a3eacfd6aed7079c5794ec7651effe10b5530837e8ad32fcd6fb9b0b70af0"
+                    "checksum": "82f0ba58686a052f034a65652fa0cd2f20c4a8b86232f57584811edc43ea757f"
                 }
             ]
         },
         {
             "id": "treesitter_typescript",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1300,33 +1300,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_typescript-aarch64-darwin.zip",
-                    "checksum": "9a40bc30f70bd812f35d1c7dfda3c6145ee81bf9c025fdfa597d6cc2e1a170d3"
+                    "checksum": "54a34eaf7dc1c7f8481e7caa7429850f3303468e1acb88bbc9b102b309a4a8d6"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_typescript-aarch64-linux.zip",
-                    "checksum": "49532431118bba73735a739fb328b35cb400e552603f6a769a7e58397f3f534a"
+                    "checksum": "8645ab5120d32cc828c7f185e95437d70b704520cd5111fa984824c23b45da07"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_typescript-x86_64-darwin.zip",
-                    "checksum": "ab5527a355eea171873109f47a25f0d076bee88919ba2ed6ed807f40852363c4"
+                    "checksum": "15531b0b6fcd396c4c2ad3cbb4fbd7736120c3f808361e37da44455c2a058250"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_typescript-x86_64-linux.zip",
-                    "checksum": "4accd7c32d2ac129702ae86accb69c992518aad0dd765d3b4bd725957dd217a5"
+                    "checksum": "1f9cbe409d3711c36094d80bb59bb2c1cc54f88489dbcb0a836e6951881c482e"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_typescript-x86_64-windows.zip",
-                    "checksum": "835d6675a13e3b81e5d2e1c721603b355f9c8960433a4f83dd49368a1b79e3e5"
+                    "checksum": "b3b7717904243653e247601aa6d61e1037535f518479acf7006c2df22744eb41"
                 }
             ]
         },
         {
             "id": "treesitter_xml",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1346,33 +1346,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_xml-aarch64-darwin.zip",
-                    "checksum": "ddad0b402931c34cf9b9ba27a01378d1113711d48f1b0543979b51e1e928873a"
+                    "checksum": "6dca9088019fbb6ebb62e7c57d3ec6051aa55181787a87f8a8da060628c61822"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_xml-aarch64-linux.zip",
-                    "checksum": "49fd7b1c35c82e6383a0cd9c853177c1d29d8d406aa8d6552f44e1baa0705df7"
+                    "checksum": "32d3c065ade8e0692de46033ee03de45d16f760fff8160d69fc4aa069714e29e"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_xml-x86_64-darwin.zip",
-                    "checksum": "4bdf30073cc92f82608ed5e66c8491e20a83316eb8f01fc5b8b74013d543e7f4"
+                    "checksum": "492a0773bd72ae25f38ac2af3805f6dd6ef311acc492474ced15754ca3e65999"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_xml-x86_64-linux.zip",
-                    "checksum": "dfea9b0de3e11c86aa4db297e85890f4d79effd82a873b6b33dd3ae6888489a3"
+                    "checksum": "0654b5134c58f584e374862ba9ee00e66701a65bc3b62674d4f4f2ab2d8b34b3"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_xml-x86_64-windows.zip",
-                    "checksum": "c3355a58bd260db517fb359b02ad85bc30eca66e54e5bb0c2881145cf41434c6"
+                    "checksum": "0648ba5b033be89fbf93960c036d540c04f04a02a388aca95b963cb1af8914a3"
                 }
             ]
         },
         {
             "id": "treesitter_yaml",
-            "version": "178",
+            "version": "179",
             "mod-version": "3",
             "type": "plugin",
             "dependencies": {
@@ -1384,33 +1384,33 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_yaml-aarch64-darwin.zip",
-                    "checksum": "48cdaf8c828d147ed5b856c02e16f56e1c4c3ba9e7516015ff7d7dac08225d37"
+                    "checksum": "58815cbd93c8697f467729c7807d66ae17d1b9341d424353382d828e0e88f3e2"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_yaml-aarch64-linux.zip",
-                    "checksum": "eb1c8679eec3b3b68d8b0abdb9cdedb0b13085dba4da14401c9509465654801b"
+                    "checksum": "5a6f558d4e33585ced0271d5f37999f12f9a1c17c8ebc4d1204e6fd3479cfe57"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_yaml-x86_64-darwin.zip",
-                    "checksum": "54d3331ef25d0050076ebb4e03686b9f4c7442a8bb3f04bc2d7cf309fdaff7be"
+                    "checksum": "a5ae7af1620ef10494c12e97c71f492e8677c0ac257f69d2a8170d0428e07f8e"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_yaml-x86_64-linux.zip",
-                    "checksum": "7986131e7d507228d744f7b0a888648c9f73f2d79ec056326d2107c8d3388a44"
+                    "checksum": "141b427286076f495d94b7244205b7cfa2af547fbae0d0f6efe2b8f2c5796ec1"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_yaml-x86_64-windows.zip",
-                    "checksum": "852269d4a472bce0ae771b896184332e3a5e7c90b30db47cf4152097d0f12ee9"
+                    "checksum": "22066b93c172a4d43f0f8767e6311dc27add2a4957e70daa51d07ced8757c1ea"
                 }
             ]
         },
         {
             "id": "treesitter_zig",
-            "version": "179",
+            "version": "180",
             "type": "plugin",
             "dependencies": {
                 "treesitter": {}
@@ -1419,27 +1419,27 @@
                 {
                     "arch": "aarch64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-darwin/treesitter_zig-aarch64-darwin.zip",
-                    "checksum": "88bbe128a27b1717a3b2a48967e130ef5772da0043d6d38df5a41815932c2e82"
+                    "checksum": "d287b61e0cb66ea64a63ad5c9c6b3cabb64396e698c277d69e433135a2deb716"
                 },
                 {
                     "arch": "aarch64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/aarch64-linux/treesitter_zig-aarch64-linux.zip",
-                    "checksum": "611ade44c2416faebf9bf6912bcbd249ce41800b9c693589e4ef25cd7ce5162f"
+                    "checksum": "34c9bfe7d3d63e934d81a1450491895cdd131b63b868f8be51fe5e770c11e7d5"
                 },
                 {
                     "arch": "x86_64-darwin",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-darwin/treesitter_zig-x86_64-darwin.zip",
-                    "checksum": "e932a35136e60860dd3ec90675a48142faaf67f81e8f2b414c4be3f7106f88cd"
+                    "checksum": "305418fc27eee71d8879bf8894433188a89f4305a037185c7088d16bffcc6e1d"
                 },
                 {
                     "arch": "x86_64-linux",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-linux/treesitter_zig-x86_64-linux.zip",
-                    "checksum": "aabcc03715602d3c0c15e3dc3f3efeb314141178c8597ff21926d5203cd3cbee"
+                    "checksum": "d0b09db2a4d7da02eeafd5250105e76789036df037238aab35f1724fc55338d7"
                 },
                 {
                     "arch": "x86_64-windows",
                     "url": "https://github.com/pragtical/treesitter-languages/releases/download/x86_64-windows/treesitter_zig-x86_64-windows.zip",
-                    "checksum": "4232bad71c821f635d531b195f06bfb737e4c0adac67acd6c20b3bb6bec7ebd5"
+                    "checksum": "c53f54e8bf379a81ed8ae3667608011801122f9a8a379c9e80f65cb87c31cf60"
                 }
             ],
             "mod-version": "3"
