@@ -55,11 +55,11 @@
             "package_format": "5"
         },
         "cpp": {
-            "commit": "c009222808634c1014f82438d4883753516a2c24",
+            "commit": "70095df84e82f9d022ed884aaf6d002dca0cc11d",
             "files": {
                 "incs": {
                     "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "src/tree_sitter/array.h": "4483dc3d37ab62fc8cabd5cfbd7de8267a2b1e3b12da3a90a5b8b324dacd5498",
+                    "src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
@@ -67,8 +67,8 @@
                     "injections.scm": "cf1a52cb953a35f2a2715129cdd4312443bde423bc49aa132b9da74ef234f096"
                 },
                 "srcs": {
-                    "src/parser.c": "0007727b6e1fbc07657b6a4bf5dc39f524c6009fa347f9faaf180fa9ab17e999",
-                    "src/scanner.c": "cf60387d290271f4d2fb558d0569b2b9ef879cb72206a9df5cc73b0b1a4b20ff"
+                    "src/parser.c": "9036c65d9eb2d03f746b8734ec63e5c5defa5e2031065afd24e5430e76bae4dd",
+                    "src/scanner.c": "9bc899d3bfbf82d3c00fdd9fcd78d661e81acbc36c9651db6ac07c7533b2313f"
                 }
             },
             "package_format": "5"
@@ -397,12 +397,12 @@
             "source_path": "tree-sitter-markdown-inline"
         },
         "php": {
-            "commit": "c1e13490bd656b8869cd47e6f74997ed46750a08",
+            "commit": "5c10d02ee7baab9c3dc3b269707bf8376b332b12",
             "files": {
                 "incs": {
-                    "common/scanner.h": "09c626e5a9588b06f2f943967c6a6eef476dc5f008086ff8d099df3eb36c7709",
+                    "common/scanner.h": "c08e5374807f5aa3a918de283e3b370c3440556125cbffae00f491e64bdb0b74",
                     "php/src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "php/src/tree_sitter/array.h": "20e6ba85abb9d5b7e2e6dedf675c9424a057a06feee03aa3e2dd48a1cb4bf8a2",
+                    "php/src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "php/src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
@@ -410,7 +410,7 @@
                     "injections.scm": "bef9f28d3bcf124efacc6c91039c0e5c887b5e3e11f2b1a34075e2c330a838ac"
                 },
                 "srcs": {
-                    "php/src/parser.c": "1a3fe13dbccf54f13342d410d7cbbe351ae0e931c8bc475e8e2561c3f7e60ee0",
+                    "php/src/parser.c": "d7c13f6f2dbebc9d9b37fb000f63771cb407085f21de67c3ca327d42443e298d",
                     "php/src/scanner.c": "b35acefea3495f70c9f68226898e51bdd1cd970dcb4b32c00d96858776f79b0c"
                 }
             },
@@ -418,12 +418,12 @@
             "source_path": "php"
         },
         "php_only": {
-            "commit": "c1e13490bd656b8869cd47e6f74997ed46750a08",
+            "commit": "5c10d02ee7baab9c3dc3b269707bf8376b332b12",
             "files": {
                 "incs": {
-                    "common/scanner.h": "09c626e5a9588b06f2f943967c6a6eef476dc5f008086ff8d099df3eb36c7709",
+                    "common/scanner.h": "c08e5374807f5aa3a918de283e3b370c3440556125cbffae00f491e64bdb0b74",
                     "php_only/src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "php_only/src/tree_sitter/array.h": "20e6ba85abb9d5b7e2e6dedf675c9424a057a06feee03aa3e2dd48a1cb4bf8a2",
+                    "php_only/src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "php_only/src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
@@ -431,7 +431,7 @@
                     "injections.scm": "599c4eb6f56411ba3dcae175a692461f50dd15ea321970963c986881ad8c8dd9"
                 },
                 "srcs": {
-                    "php_only/src/parser.c": "baeb2074642adfd2d8bfa2be84fc41d73fee24698a025bd26489cf7db719a660",
+                    "php_only/src/parser.c": "57b3521bc41eeb17278a3dc35ad617ac8c300527faac65616cd26a25d6e18c26",
                     "php_only/src/scanner.c": "c4053e25df6a299f986834778af8a964e45408be8d473270612381d0bbc3cd3d"
                 }
             },
@@ -652,5 +652,5 @@
             "package_format": "5"
         }
     },
-    "nvim-treesitter": "ddf3ac0b968a1d440eada8870ffcbdd0a2b9ecca"
+    "nvim-treesitter": "e5761b293d91875585ff3d96b60fb9d7d778d30a"
 }
