@@ -192,18 +192,18 @@
             "package_format": "5"
         },
         "gosum": {
-            "commit": "27816eb6b7315746ae9fcf711e4e1396dc1cf237",
+            "commit": "f54d6a4e7659fce9de7305832895b25b6fc3b03c",
             "files": {
                 "incs": {
                     "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+                    "src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
                     "highlights.scm": "ff356b644c0382e22572f388eafb741d422e87603d63f8d633cf89b35166ee63"
                 },
                 "srcs": {
-                    "src/parser.c": "c4188c74bf59dd1856724904f12114a71bbaa77a89acfcfd17dbd7da909bc2af"
+                    "src/parser.c": "1ca2444dd7afaa646423c593bca2d16cd60afd7f5426b9004ca4e58bfa67326b"
                 }
             },
             "package_format": "5"
@@ -231,7 +231,7 @@
         "html_tags": {
             "files": {
                 "queries": {
-                    "highlights.scm": "6386b0ce5dd935c884f30b807abac0e536b0f0083655de0348e5e14a17dc91dd",
+                    "highlights.scm": "ddaa8f72d531ccb9c5e275d9c332aaa70fe51d4a3461ff93b00c0c8906191bee",
                     "injections.scm": "cbcad2d09ecb765ebbe313fe80ccf272d9017d557d8403eb64f6294574089eff"
                 }
             },
@@ -338,11 +338,11 @@
             "package_format": "5"
         },
         "lua": {
-            "commit": "10fe0054734eec83049514ea2e718b2a56acd0c9",
+            "commit": "2eb7203be0ef826d96b097b9d144a5f0ddb71b15",
             "files": {
                 "incs": {
                     "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "src/tree_sitter/array.h": "31e60a1bff6f715afacce03b5b70efe42b58371b4f9595dd4af52a577ff9608c",
+                    "src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
@@ -357,16 +357,16 @@
             "package_format": "5"
         },
         "markdown": {
-            "commit": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+            "commit": "a17750cc77a990ed1995a148dc1fc32acc6929eb",
             "files": {
                 "incs": {
                     "tree-sitter-markdown/src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "tree-sitter-markdown/src/tree_sitter/array.h": "20e6ba85abb9d5b7e2e6dedf675c9424a057a06feee03aa3e2dd48a1cb4bf8a2",
+                    "tree-sitter-markdown/src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "tree-sitter-markdown/src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
                     "highlights.scm": "7b71d4994cf3968e16d033ac59d28bb034427dd41be6a057b7a2985e2dfbe5b8",
-                    "injections.scm": "34090de78df99b5ea84c2fbb9324f2b7c32e602043595286e83f1a1ac126073c"
+                    "injections.scm": "19e38e8b302f0264a7c086e31bd158be42a85d8237c9b9bc958d243cca5c2ab6"
                 },
                 "srcs": {
                     "tree-sitter-markdown/src/parser.c": "65f50b1ecda5978d4926690cf69a2b655d53b2523de2cc4d98ff11c3e0831dd9",
@@ -377,16 +377,16 @@
             "source_path": "tree-sitter-markdown"
         },
         "markdown_inline": {
-            "commit": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+            "commit": "a17750cc77a990ed1995a148dc1fc32acc6929eb",
             "files": {
                 "incs": {
                     "tree-sitter-markdown-inline/src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "tree-sitter-markdown-inline/src/tree_sitter/array.h": "20e6ba85abb9d5b7e2e6dedf675c9424a057a06feee03aa3e2dd48a1cb4bf8a2",
+                    "tree-sitter-markdown-inline/src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "tree-sitter-markdown-inline/src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
                     "highlights.scm": "b2ea908477f2c256465c0f6760cba79160569c2a69197bf6781122a14e0cd516",
-                    "injections.scm": "051f44218e0fe25cd949dfccad80699d5456ee379c7c4cfa18a5165776ecab0e"
+                    "injections.scm": "032a2db686053e07e6575930054378fc77add37668651f765c9f63db0d4f1d4a"
                 },
                 "srcs": {
                     "tree-sitter-markdown-inline/src/parser.c": "d3522438b8bd46b519ba243c9ba84b83803feee77607a38105c3a2b63caac49c",
@@ -397,7 +397,7 @@
             "source_path": "tree-sitter-markdown-inline"
         },
         "php": {
-            "commit": "5c10d02ee7baab9c3dc3b269707bf8376b332b12",
+            "commit": "fe440b9e14feb12e63498e8287f4910d7009e0ae",
             "files": {
                 "incs": {
                     "common/scanner.h": "c08e5374807f5aa3a918de283e3b370c3440556125cbffae00f491e64bdb0b74",
@@ -410,7 +410,7 @@
                     "injections.scm": "bef9f28d3bcf124efacc6c91039c0e5c887b5e3e11f2b1a34075e2c330a838ac"
                 },
                 "srcs": {
-                    "php/src/parser.c": "d7c13f6f2dbebc9d9b37fb000f63771cb407085f21de67c3ca327d42443e298d",
+                    "php/src/parser.c": "80a8bd57f59d33315148730ce6e3d235bb2143dcbbdfafb2614b41dafb319d42",
                     "php/src/scanner.c": "b35acefea3495f70c9f68226898e51bdd1cd970dcb4b32c00d96858776f79b0c"
                 }
             },
@@ -418,7 +418,7 @@
             "source_path": "php"
         },
         "php_only": {
-            "commit": "5c10d02ee7baab9c3dc3b269707bf8376b332b12",
+            "commit": "fe440b9e14feb12e63498e8287f4910d7009e0ae",
             "files": {
                 "incs": {
                     "common/scanner.h": "c08e5374807f5aa3a918de283e3b370c3440556125cbffae00f491e64bdb0b74",
@@ -431,7 +431,7 @@
                     "injections.scm": "599c4eb6f56411ba3dcae175a692461f50dd15ea321970963c986881ad8c8dd9"
                 },
                 "srcs": {
-                    "php_only/src/parser.c": "57b3521bc41eeb17278a3dc35ad617ac8c300527faac65616cd26a25d6e18c26",
+                    "php_only/src/parser.c": "cfdefd614af4ab218d3fb3d5d5fc33cb174434f9f7f09d7dc744e6ca67051f81",
                     "php_only/src/scanner.c": "c4053e25df6a299f986834778af8a964e45408be8d473270612381d0bbc3cd3d"
                 }
             },
@@ -532,18 +532,18 @@
             "package_format": "5"
         },
         "toml": {
-            "commit": "64b56832c2cffe41758f28e05c756a3a98d16f41",
+            "commit": "3aed5691e5643ab85f524a36a3f9c825d3c89a4f",
             "files": {
                 "incs": {
                     "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "src/tree_sitter/array.h": "4ff743903dc46f5db6aa54f31c6b4d160a8a9779e5b2ab1ee59ae7ebcd850ea1",
-                    "src/tree_sitter/parser.h": "a1f6ef161fbaf48a0e10fca90ef5290a062462b307b3898aa562993853b9f80a"
+                    "src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
+                    "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
                     "highlights.scm": "059618709a4c7e6b287643a68282257e197c5a05cfb9d82b6ac517d32230cb12"
                 },
                 "srcs": {
-                    "src/parser.c": "1991a2608e6f0214e563fe5f762e8df72954dc69a3dd9a1e22ea8a870e4052c3",
+                    "src/parser.c": "3300c41a04a032e36d9aae8debd3eae9ce5063e5fc4cd8a8017be9d933b84804",
                     "src/scanner.c": "b25ff3b5034f40046e9a041d1e9110aa46d081706bbd1b748b480701aa6f5bde"
                 }
             },
@@ -592,20 +592,20 @@
             "source_path": "typescript"
         },
         "xml": {
-            "commit": "5000ae8f22d11fbe93939b05c1e37cf21117162d",
+            "commit": "e1c7ecca3858f3b014a5ac010eb297dea3d931f7",
             "files": {
                 "incs": {
                     "common/scanner.h": "ce5082af60b1808035a43c3df129df9b811c9c69949fdb664a351f7aae340409",
                     "xml/src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "xml/src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+                    "xml/src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "xml/src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
                     "highlights.scm": "772f65c715f65030325f30a613bd09ac7bd4c3f971e09a60c3fe6b33096272aa",
-                    "injections.scm": "a6603158f5d21b5a2c85a4eac3dddee2c3b9f8719e74e23a263b4f014041f7e3"
+                    "injections.scm": "0db5609cb1e99946733414309fac8db239f944fab2053153334a4f31edbeb3fa"
                 },
                 "srcs": {
-                    "xml/src/parser.c": "e00f74ae7edcfc5e0cf9dc551a41a02e88a86dad9d6d13820e292bde794cdd94",
+                    "xml/src/parser.c": "eba39ee01336c5a6e353d1110fdbab9957a8f882cdd6b50ab496105e209642f2",
                     "xml/src/scanner.c": "c49be7a88f5bc0feee512ce704dc05b1fd53c20f2110a46fb987bd93509ef806"
                 }
             },
@@ -613,14 +613,14 @@
             "source_path": "xml"
         },
         "yaml": {
-            "commit": "a1c4812a73ec5e089de8e441fdea3a921e8d5079",
+            "commit": "53883504a69172b4d9e94684ebeacf0b53dc1d83",
             "files": {
                 "incs": {
-                    "src/schema.core.c": "91e56c3f3ae6fad1803b739ce4eb4568a782a9aec710f733db2f3e38d407a4d5",
-                    "src/schema.json.c": "3a18e4406aa8cdaea2806483e11c50e1a392fd72cf8f54ab7f189b3728836949",
-                    "src/schema.legacy.c": "4f7ca12361e848214beceaa95ae615048317039ea4736c6eec956e3e8da4694c",
+                    "src/schema.core.c": "3e16620e67580828e6db4ce9d0d2eeb17d8a7ae091e8633d76a634dc1177f39f",
+                    "src/schema.json.c": "842cee1033c236538aec820a30700bdbdb1b90870a18ff7d6caaed4c4d84db35",
+                    "src/schema.legacy.c": "2a4baa13ecda448f98ee6a76a753231e1a418d315bbb73c4dde5c6e3ee00afc1",
                     "src/tree_sitter/alloc.h": "b29c1c9fb7cc82f58c84b376df1297d6e2737a1d655fd356db0859e3c29c2fea",
-                    "src/tree_sitter/array.h": "5bdf6ed1a78e3409fd443e085ca967a64c188a5d082aaf7f819bccd53a471c94",
+                    "src/tree_sitter/array.h": "e6484bb392134f733f803f2a14fef591b40010308ba39e23d64c71e5b70dff82",
                     "src/tree_sitter/parser.h": "180b893c8734778fd32f372dfbc27bd6ad1cd2221f26150b31256ff6716320d2"
                 },
                 "queries": {
@@ -628,8 +628,8 @@
                     "injections.scm": "8349bd07691e2e610decdfc7b898bb5b01b226aae8745217bc811427f7af6742"
                 },
                 "srcs": {
-                    "src/parser.c": "02c5d32e95fa018a3c3ba7d7134d84bb7d5595c8874aa7ae6582745d9b40dede",
-                    "src/scanner.c": "a510c0ca699cf3853bd2192bf103e11132414bc002fe952a88a7106ffb5d44e9"
+                    "src/parser.c": "1d90b4c2637f4c6592da311a47bc143789b8b955eec653766a0b3d3e9b0727cc",
+                    "src/scanner.c": "8affd2d8d53c53df18193bb7f976490f784b10903a8226419da82c84f8b67e91"
                 }
             },
             "package_format": "5"
@@ -643,7 +643,7 @@
                     "src/tree_sitter/parser.h": "a3eb18ef034b3f4255b965a26caa276f9cfe13a79573b402f1a12dc5018052aa"
                 },
                 "queries": {
-                    "highlights.scm": "c237918978190e755b6f30544d7e177abf88a8fc6fa793ebba46fc45920476fd"
+                    "highlights.scm": "073cca23f3199189d0690a27ed5e79bf0728253b8edfc87642b387c11fac2b13"
                 },
                 "srcs": {
                     "src/parser.c": "537d08b4473297d12045e07dc470bcd069ba2eb239ebb405f7bc755e63a12d27"
@@ -652,5 +652,5 @@
             "package_format": "5"
         }
     },
-    "nvim-treesitter": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49"
+    "nvim-treesitter": "5cc7f4c105f890c010edd75d70537d2062517b7e"
 }
